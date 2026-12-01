@@ -126,6 +126,11 @@ jobs:
               throw "Expected an unsigned theme extension, but $extension has signature status $($signature.Status)."
           }
 
+      - name: Install Inno Setup
+        run: |
+          choco install innosetup -y --no-progress
+          "C:\Program Files (x86)\Inno Setup 6" >> $env:GITHUB_PATH
+
       - name: Locate packaging tools
         id: packaging_tools
         if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.package_artifacts == true)
