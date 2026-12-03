@@ -20,7 +20,7 @@ SIZE CaptionMetrics::CalculateButtonSize(CaptionButtons style, int cySize, int b
 	{
 	case CaptionButtons::WindowsVista:
 		std::tie(heightRatio, loneWidthRatio, closeWidthRatio, maxWidthRatio, minWidthRatio) =
-			std::make_tuple(0.85714287f, 2.1904762f, 2.1904762f, 1.1904762f, 1.2857143f);
+			std::make_tuple(0.85714287f, 2.2380953f, 2.2380953f, 1.2857143f, 1.3809524f);
 		break;
 	case CaptionButtons::Windows7:
 	default:
